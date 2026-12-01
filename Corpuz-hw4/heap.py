@@ -1,3 +1,4 @@
+
 class Heap:
 
     def __init__(self):
@@ -20,14 +21,15 @@ class Heap:
             right = (index * 2) + 2
             smallest = index
 
-            if left < self.items and self.nodes[left] < self.nodes[smallest]:
-                smallest = left
+            if left < len(self.nodes):
+                if self.nodes[left] > self.nodes[smallest]:
+                    smallest = left
 
-            if right <= self.items:
-                smallest = right
+            if right < len(self.nodes):
+                if self.nodes[right] < self.nodes[smallest]:
+                    smallest = right
 
-            if smallest == index:
-                break
+
 
             self.nodes[smallest], self.nodes[index] = self.nodes[index], self.nodes[smallest]
 
@@ -72,7 +74,6 @@ class Heap:
         index = (self.items // 2) - 1
         for i in range(index,-1,-1):
             self.heapify_down(i)
-
 
     def __str__(self) -> str:
         pStr = "Heap: ["

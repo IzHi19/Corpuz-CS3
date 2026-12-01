@@ -1,6 +1,5 @@
 from heap import Heap
 
-
 testHeap = Heap()
 def test1():
 
@@ -27,9 +26,6 @@ def test3():
 
 
 
-
-
-
 if __name__ == '__main__':
     print("Test 1: Insert and Peek")
     print("")
@@ -43,7 +39,7 @@ if __name__ == '__main__':
 
     print("")
 
-    print("Test 3: Extract Min")
+    print("Test 3: Build Heap")
     print("")
     test3()
 

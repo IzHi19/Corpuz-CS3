@@ -32,18 +32,39 @@ class Graph:
         if vName not in self.vertices:
             self.vertices[vName] = Vertex(vName)
 
+    def get_edge(self,eName):
+        if eName not in self.vertices:
+            return None
+        else:
+            return self.vertices[eName]
+
 
     #Queue
     #referenced from GeeksforGeeks on Queues for Python
     def bfs(self,start):
 
-        q = start
+        queue = []
+        queue.append(start)
+        visited = []
+        visited.append(start)
 
-        for vertex in self.vertices:
-            q.append(vertex)
+        for n in visited:
+            n.visited = True
+
+        while queue:
+            s = queue.pop(0)
+            for i in self.vertices[s].neighbors:
+                if i not 
+
+
 
 
 
 
     #List
-    # def dfs(self):
+    #referenced from GeeksforGeeks on DFS
+    def dfs(self):
+        for n in self.vertices:
+            n.visited = True
+
+
