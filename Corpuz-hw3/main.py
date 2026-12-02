@@ -31,13 +31,19 @@ if __name__ == '__main__':
     for vertex in gp.vertices.values():
         print(f"Vertex: {vertex.name}")
 
-        # for n in vertex.neighbors:
-        #     print(f"Neighbor: {n}")
+    bName = input(str("Starting Vertex: "))
+    while bName not in gp.vertices:
+        bName = input(str("Starting Vertex: "))
+
+    print(f"BFS: {gp.bfs(bName)}")
+
+    dName = input(str("Starting Vertex: "))
+    while dName not in gp.vertices:
+        dName = input(str("Starting Vertex: "))
+
+    print(f"DFS: {gp.dfs(dName)}")
 
 
-    # vName = input(str("Starting Vertex: "))
-    # while vName not in gp.vertices:
-    #     vName = input(str("Starting Vertex: "))
 
-    # vStart = gp.get_edge(vName)
-    # bfs(vStart)
+
+
