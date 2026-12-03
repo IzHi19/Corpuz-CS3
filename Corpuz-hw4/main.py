@@ -1,4 +1,5 @@
 from heap import Heap
+from heap import heap_sort
 
 testHeap = Heap()
 test3Heap = Heap()
@@ -34,6 +35,12 @@ def test4():
 
     print(f"delete(2): {test3Heap}")
 
+def test5():
+    testArr = [64,34,25,12,22,11,90]
+    print(heap_sort(testArr))
+
+
+
 if __name__ == '__main__':
     print("Test 1: Insert and Peek")
     print("")
@@ -57,6 +64,11 @@ if __name__ == '__main__':
     print("")
     test4()
 
+    print("")
+
+    print("Test 5: Heap Sort")
+    print("")
+    test5()
 
 
 

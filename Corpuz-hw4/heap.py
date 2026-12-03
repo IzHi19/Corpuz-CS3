@@ -124,12 +124,13 @@ class Heap:
 
 
 
-def heap_sort(array) -> []:
+def heap_sort(array) -> list:
     newHeap = Heap()
     newHeap.build_heap(array)
 
+    min = []
     while len(newHeap.nodes) > 0:
-        newHeap.extract_min()
+        min.append(newHeap.extract_min())
 
+    return min
 
-    return newHeap.nodes
