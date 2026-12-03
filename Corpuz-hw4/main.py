@@ -1,6 +1,7 @@
 from heap import Heap
 
 testHeap = Heap()
+test3Heap = Heap()
 def test1():
 
     testList = [15,10,20,8,25,3]
@@ -18,13 +19,20 @@ def test2():
 
 def test3():
     testArr = [42,18,7,35,12,50,3,27]
-    test3Heap = Heap()
     test3Heap.build_heap(testArr)
 
     print(test3Heap)
     print(test3Heap.size())
 
 
+def test4():
+
+    test3Heap.decrease_key(5, 1)
+    print(f"decrease key(5,1): {test3Heap}")
+
+    test3Heap.delete(2)
+
+    print(f"delete(2): {test3Heap}")
 
 if __name__ == '__main__':
     print("Test 1: Insert and Peek")
@@ -42,6 +50,13 @@ if __name__ == '__main__':
     print("Test 3: Build Heap")
     print("")
     test3()
+
+    print("")
+
+    print("Test 4: Decrease Key & Delete")
+    print("")
+    test4()
+
 
 
 
