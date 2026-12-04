@@ -14,7 +14,9 @@ if __name__ == '__main__':
         string = str(input("Input your string: "))
         test += string
 
+    initialSize = len(test) * 8
     print("Input String: ", test)
+    print("Initial Size: ", initialSize)
     newHuff.countFreq(test)
     print("Frequencies: ", newHuff.freq)
     newHuff.buildTree()
@@ -22,8 +24,12 @@ if __name__ == '__main__':
     print("Codes: ", newHuff.codes)
     encoded = newHuff.encode(test)
     print("Encoded String: ", encoded)
-    decoded = newHuff.decode(encoded)
+    encodedSize = len(encoded)
+    print("Encoded Size: ", encodedSize)
+    ratio = encodedSize / initialSize
+    print("Compress Ratio: ", ratio)
 
+    decoded = newHuff.decode(encoded)
     print("Decoded String: ", decoded)
 
 
