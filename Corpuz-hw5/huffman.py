@@ -108,9 +108,10 @@ class HuffTree:
     def encode(self,text):
         encoded = ""
         for char in text:
-            print(self.codes)
-            print(text)
             encoded += self.codes[char]
+
+
+        return encoded
 
 
     def decode(self,bits):
@@ -119,9 +120,9 @@ class HuffTree:
 
         for char in bits:
 
-            if char == 0:
+            if char == "0":
                 currNode = currNode.left
-            elif char == 1:
+            elif char == "1":
                 currNode = currNode.right
 
             if currNode.left is None and currNode.right is None:

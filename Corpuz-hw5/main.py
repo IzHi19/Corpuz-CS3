@@ -14,15 +14,18 @@ if __name__ == '__main__':
         string = str(input("Input your string: "))
         test += string
 
-    print(test)
+    print("Input String: ", test)
     newHuff.countFreq(test)
-    print(newHuff.freq)
-
+    print("Frequencies: ", newHuff.freq)
     newHuff.buildTree()
-
     newHuff.buildCodes(newHuff.root,"")
+    print("Codes: ", newHuff.codes)
+    encoded = newHuff.encode(test)
+    print("Encoded String: ", encoded)
+    decoded = newHuff.decode(encoded)
 
-    print(newHuff.encode(test))
+    print("Decoded String: ", decoded)
+
 
 
 
